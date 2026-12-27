@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b1a10">
+  <meta name="description" content="Quadrillion Carrots 돌당근 서버. 스트리머를 위한 설치, 방송 연동, 후원 효과 안내.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="돌당근 서버 위키 | Quadrillion Carrots">
+  <meta property="og:description" content="설치부터 방송 연동, 후원 효과까지 한눈에 확인하세요.">
+  <title>돌당근 서버 위키 | Quadrillion Carrots</title>
+  <style>
+    :root{--ink:#33210f;--muted:#75604b;--paper:#fffaf0;--canvas:#f6ecdc;--soil:#2b1a10;--soil-2:#442918;--carrot:#ed7b25;--carrot-deep:#b94e0b;--leaf:#5e9a3d;--leaf-pale:#e0efd6;--line:#ead8bf;--danger:#a9462d;--danger-pale:#f9e0d5;--shadow:0 5px 0 #d7bd9635}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:82px} body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.65 Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all} a{color:inherit} button,a{-webkit-tap-highlight-color:transparent} a:focus-visible{outline:3px solid var(--carrot);outline-offset:3px}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}[hidden]{display:none!important}
+    header{position:sticky;top:0;z-index:10;background:var(--soil);border-bottom:3px solid var(--leaf);color:#fff5e6}.nav{max-width:1120px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:17px;font-weight:950;text-decoration:none;white-space:nowrap}.brand b{color:#ffad62}.navlinks{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.navlinks a{padding:8px 11px;border-radius:8px;color:#f5dfc7;font-size:14px;font-weight:800;text-decoration:none;white-space:nowrap}.navlinks a:hover{color:#ffb06a}.navlinks a[aria-current="page"]{background:var(--carrot);color:var(--soil)}
+    .hero{min-height:calc(100svh - 67px);display:grid;place-items:center;padding:54px 24px 90px;overflow:hidden;position:relative;text-align:center;background:radial-gradient(ellipse at 50% 22%,#fff9ec 0,#f6ecdc 53%,#ead6b8 130px)}.hero:before,.hero:after{position:absolute;content:"";border-radius:50%;pointer-events:none}.hero:before{width:620px;height:620px;right:-390px;top:-340px;background:#d9eccb}.hero:after{width:420px;height:420px;left:-280px;bottom:-250px;background:#f8d8b8}.hero-inner{position:relative;width:min(720px,100%)}.eyebrow{margin:0 0 12px;color:var(--leaf);font-size:12px;font-weight:950;letter-spacing:.16em}.hero-mark{font-size:52px;line-height:1;filter:drop-shadow(0 5px 0 #e9bd91)}.hero h1{margin:10px 0 10px;font-size:clamp(42px,8vw,78px);font-weight:950;letter-spacing:-.075em;line-height:1.05;color:var(--carrot-deep);text-shadow:0 3px 0 #ffd5af}.hero h1 b{color:var(--leaf);font-weight:inherit}.hero .lead{max-width:510px;margin:0 auto;color:var(--muted);font-size:clamp(16px,2.3vw,19px);font-weight:700}.platforms{display:flex;justify-content:center;gap:7px;margin:20px 0 0}.badge{border:1px solid;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:900}.soop{background:#e2eefc;border-color:#bdd3f2;color:#205798}.chzzk{background:#dcf5e8;border-color:#afe0c7;color:#16764a}.actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:11px 18px;border:1px solid var(--carrot-deep);border-radius:9px;background:var(--carrot);box-shadow:0 3px 0 #ad490e;color:#26150a;font-size:14px;font-weight:950;text-decoration:none}.btn:hover{transform:translateY(-1px)}.btn.secondary{background:var(--paper);border-color:var(--line);box-shadow:0 3px 0 #ddc6a7;color:var(--ink)}.hero-note{margin:21px 0 0;color:#8b735d;font-size:13px}
+    .wrap{max-width:1080px;min-height:calc(100svh - 67px);margin:auto;padding:42px 24px 64px}.section{margin:0}.section-head{display:flex;align-items:center;gap:11px;margin:0 0 17px}.num{padding:4px 9px;border-radius:7px;background:var(--soil);color:#ffb56f;font-size:12px;font-weight:950;letter-spacing:.09em}.section-head h2{margin:0;font-size:clamp(25px,4vw,31px);letter-spacing:-.065em;line-height:1.2}.section-head small{margin-left:auto;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.08em}.paper{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.intro{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:26px 28px}.intro h3{margin:0 0 8px;font-size:24px;letter-spacing:-.05em}.intro p{margin:0;color:var(--muted)}.stamp{padding:10px 13px;border:3px double var(--leaf);border-radius:8px;color:var(--leaf);font-size:14px;font-weight:950;line-height:1.35;text-align:center;transform:rotate(-5deg);white-space:nowrap}.guide{margin-top:17px;padding:23px 27px}.guide h3{margin:0 0 10px;font-size:20px;letter-spacing:-.04em}.guide p{margin:7px 0;color:#5f4c3a}.guide ol,.guide ul{margin:9px 0 0;padding-left:22px}.guide li{padding:4px 0}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:17px}.quick{padding:19px}.quick .icon{display:grid;place-items:center;width:39px;height:39px;border-radius:11px;background:#fde1c7;font-size:22px}.quick:nth-child(2) .icon{background:var(--leaf-pale)}.quick:nth-child(3) .icon{background:#f7e8bc}.quick h3{margin:11px 0 5px;font-size:17px}.quick p{margin:0;color:var(--muted);font-size:14px}.quick a{display:inline-block;margin-top:9px;color:var(--carrot-deep);font-size:13px;font-weight:900}.callout{margin-top:17px;padding:16px 18px;border:1px solid #efc28f;border-radius:11px;background:#fff0db}.callout strong{display:block;margin-bottom:3px}.callout p{margin:0;color:#73563b;font-size:14px}.callout.good{border-color:#bfd9af;background:#eef7e9}.callout.good p{color:#4b693d}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}.step{min-height:174px;padding:18px}.step .index{display:inline-grid;place-items:center;width:31px;height:31px;border-radius:50%;background:#ffc48d;font-size:14px;font-weight:950}.step h3{margin:11px 0 5px;font-size:17px;line-height:1.35}.step p{margin:0;color:var(--muted);font-size:13px}.step a{display:inline-block;margin-top:10px;color:var(--carrot-deep);font-size:13px;font-weight:900}.keys{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-top:17px}.key-card{padding:17px 18px}.key-card h3{margin:0 0 5px;font-size:17px}.key-card p{margin:0;color:var(--muted);font-size:14px}kbd{display:inline-block;padding:2px 7px;border-radius:5px;background:var(--soil);color:#fff7ed;font:800 13px/1.45 inherit;box-shadow:inset 0 -1px #0008}.tip{margin-top:17px;color:var(--muted);font-size:13px}
+    .api-summary{margin:0 0 18px;padding:20px 23px}.api-summary h3{margin:0 0 6px;font-size:20px}.api-summary p{margin:0;color:var(--muted)}.api-summary strong{color:var(--carrot-deep)}.legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.kind{display:inline-block;padding:2px 8px;border-radius:5px;font-size:12px;font-weight:900}.kind.help{background:var(--leaf-pale);color:#3e6c2a}.kind.attack{background:var(--danger-pale);color:#944027}.kind.info{background:#f9e6bb;color:#815b11}.api{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.api-card{display:grid;grid-template-columns:47px 1fr;gap:14px;padding:17px 18px}.api-card.wide{grid-column:1/-1}.api-icon{display:grid;place-items:center;width:47px;height:47px;border-radius:12px;background:var(--danger-pale);font-size:24px}.api-card.help .api-icon{background:var(--leaf-pale)}.api-card.info .api-icon{background:#f7e8bc}.api-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.api-head h3{margin:0;font-size:19px;letter-spacing:-.04em}.amount{padding:2px 7px;border-radius:5px;background:#f7d9c9;color:#8b3e29;font-size:12px;font-weight:950;white-space:nowrap}.api-card.help .amount{background:#d9ebcf;color:#426d2e}.api-card.info .amount{background:#f1d998;color:#735113}.api-card p{margin:7px 0 0;color:#604d3c;font-size:14px;line-height:1.58}.api-card p strong{color:var(--ink)}.details{margin-top:17px;padding:22px 25px}.details h3{margin:0 0 9px;font-size:20px}.details p{margin:7px 0;color:#5f4c3a}.details ul{margin:9px 0 0;padding-left:21px}.details li{margin:4px 0}.rule-note{margin-top:17px;color:var(--muted);font-size:13px}
+    .faq{display:grid;gap:11px}.faq details{padding:0 18px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}.faq summary{padding:15px 28px 15px 0;cursor:pointer;font-weight:900;list-style-position:outside}.faq p,.faq ul{color:#604d3c;font-size:14px}.faq p{margin:0 0 15px}.faq ul{margin:0 0 15px;padding-left:19px}.faq summary::marker{color:var(--carrot-deep)}.contact{margin-top:17px;padding:21px 24px}.contact h3{margin:0 0 6px;font-size:20px}.contact p{margin:0;color:var(--muted)}
+    footer{padding:25px 20px;background:var(--soil);color:#d9bea1;text-align:center;font-size:12px}footer strong{color:#ffb877;font-size:15px}footer p{margin:5px 0}footer a{color:#ffe0af}
+    @media(max-width:760px){.nav{display:block;padding:10px 16px}.brand{display:block;margin-bottom:8px}.navlinks{flex-wrap:nowrap;overflow-x:auto;gap:3px;scrollbar-width:thin}.navlinks a{padding:7px 9px;font-size:13px}.hero{min-height:calc(100svh - 99px);padding:42px 18px 72px}.hero-mark{font-size:45px}.wrap{padding:26px 15px 42px}.section-head small{display:none}.intro{padding:20px;grid-template-columns:1fr}.stamp{justify-self:start;transform:none}.quick-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.step{min-height:150px}.keys,.api{grid-template-columns:1fr}.api-card.wide{grid-column:auto}.guide,.details{padding:20px}.api-summary{padding:19px}.hero h1{font-size:48px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="nav" aria-label="주 메뉴">
+    <a class="brand" href="#home">🥕 돌당근 <b>서버 위키</b></a>
+    <div class="navlinks">
+      <a data-tab="home" href="#home">홈</a>
+      <a data-tab="start" href="#start">방송 시작</a>
+      <a data-tab="api" href="#api">후원 효과</a>
+      <a data-tab="help" href="#help">문제 해결</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="hero tab-panel" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow">QUADRILLION CARROTS · STREAMER GUIDE</p>
+      <div class="hero-mark" aria-hidden="true">🥕</div>
+      <h1>돌<b>당근</b> 서버</h1>
+      <p class="lead">게임을 켜고 방송을 연동하면, 시청자의 후원과 채팅이 당근밭에 바로 반영됩니다.</p>
+      <div class="platforms" aria-label="지원 방송 플랫폼"><span class="badge soop">SOOP</span><span class="badge chzzk">치지직</span></div>
+      <div class="actions"><a class="btn" href="#start">방송 시작하기</a><a class="btn secondary" href="#api">후원 효과 보기</a></div>
+      <p class="hero-note">스트리머가 알아야 할 설치·연동·효과만 간단히 모았습니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap" hidden>
+    <section class="section tab-panel" id="start" hidden>
+      <div class="section-head"><span class="num">01</span><h2>방송 시작</h2><small>START STREAMING</small></div>
+      <article class="paper intro">
+        <div><h3>설치 한 번, 방송마다 연동 확인</h3><p>처음에는 모드로더를 설치하고, 방송을 시작할 때는 모드 바로가기 실행과 플랫폼 연동만 확인하면 됩니다.</p></div>
+        <div class="stamp">방송 전<br>3분 체크</div>
+      </article>
+      <ol class="steps" aria-label="설치 순서">
+        <li class="paper step"><span class="index">1</span><h3>게임 설치</h3><p>Steam에서 <strong>Quadrillion Carrots</strong>를 설치합니다.</p><a href="https://store.steampowered.com/app/5152560/" target="_blank" rel="noopener noreferrer">Steam 상점 열기</a></li>
+        <li class="paper step"><span class="index">2</span><h3>모드 설치</h3><p>받은 <strong>모드로더설치기.zip</strong>을 압축 해제합니다.</p></li>
+        <li class="paper step"><span class="index">3</span><h3>설치.bat 실행</h3><p><strong>설치.bat</strong>을 더블클릭합니다. 게임 폴더는 자동으로 찾으며, 설치 중 게임이 한 번 켜졌다 꺼집니다.</p></li>
+        <li class="paper step"><span class="index">4</span><h3>모드 바로가기 실행</h3><p>바탕화면의 <strong>Quadrillion Carrots (모드)</strong>로 게임을 켭니다.</p></li>
+      </ol>
+      <p class="tip">※ 게임 업데이트 뒤에는 모드 바로가기로 한 번 실행하세요. 모드 파일을 자동으로 다시 만듭니다.</p>
+
+      <div class="section-head" style="margin-top:36px"><span class="num">02</span><h2>방송 연동과 단축키</h2><small>IN GAME</small></div>
+      <div class="keys">
+        <article class="paper key-card"><h3><kbd>F9</kbd> SOOP 연동</h3><p>게임 창에서 F9를 누른 뒤 SOOP 로그인을 완료하세요.</p></article>
+        <article class="paper key-card"><h3><kbd>F8</kbd> 치지직 연동</h3><p>게임 창에서 F8를 누른 뒤 치지직 로그인을 완료하세요.</p></article>
+        <article class="paper key-card"><h3><kbd>F10</kbd> 연동 해제</h3><p>F10을 두 번 누르면 SOOP·치지직 연동을 모두 해제합니다.</p></article>
+        <article class="paper key-card"><h3><kbd>F7</kbd> 누락 후원 직접 지급</h3><p>후원 효과가 누락됐을 때 직접 지급 메뉴를 엽니다. 실제 후원과 같은 효과가 적용됩니다.</p></article>
+      </div>
+      <aside class="callout good"><strong>방송 전 확인</strong><p>게임 창을 앞에 둔 상태에서 단축키를 누르세요. 연동을 마치면 다음부터는 게임 실행 시 자동으로 연결됩니다.</p></aside>
+      <div class="quick-grid">
+        <article class="paper quick"><div class="icon">🌱</div><h3>기본 목표</h3><p>당근을 수확해 팔고, 도구와 드론을 업그레이드하며 새 밭을 엽니다.</p><a href="#api">시청자 효과 확인 →</a></article>
+        <article class="paper quick"><div class="icon">📺</div><h3>시청자 참여</h3><p>후원은 즉시 효과가 되고, 일부 효과는 지정 채팅어로 시청자가 함께 참여합니다.</p><a href="#api">채팅 참여 효과 →</a></article>
+        <article class="paper quick"><div class="icon">🛠️</div><h3>문제가 생기면</h3><p>누락 후원은 F7로 처리하고, 설치 오류는 모드 로그에서 확인합니다.</p><a href="#help">문제 해결 →</a></article>
+      </div>
+    </section>
+
+    <section class="section tab-panel" id="api" hidden>
+      <div class="section-head"><span class="num">03</span><h2>후원 효과</h2><small>DONATION EFFECTS</small></div>
+      <article class="paper api-summary">
+        <h3>후원 개수 기준</h3>
+        <p><strong>SOOP</strong>의 별풍선·애드벌룬·영상풍선·대결미션·도전미션은 같은 개수로 반응합니다. <strong>치지직은 치즈 100개 = 별풍선 1개</strong>로 계산합니다.</p>
+        <div class="legend"><span class="kind help">도움</span><span class="kind attack">방해</span><span class="kind info">시청자 참여</span></div>
+      </article>
+      <div class="api">
+        <article class="paper api-card attack"><div class="api-icon">🤧</div><div><div class="api-head"><span class="amount">10개</span><h3>당근알러지</h3><span class="kind attack">방해</span></div><p><strong>60초 동안</strong> 주기적으로 재채기합니다. 재채기하면 가방의 당근 2~5개가 튀어나갑니다.</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">🧑‍🌾</div><div><div class="api-head"><span class="amount">15개</span><h3>시청농</h3><span class="kind help">도움</span></div><p>시청자 농부가 플레이어 주변에서 당근을 캡니다. 같은 시청자의 후원은 시간이 누적됩니다.</p></div></article>
+        <article class="paper api-card info"><div class="api-icon">🪨</div><div><div class="api-head"><span class="amount">16개</span><h3>돌당근</h3><span class="kind info">채팅</span></div><p><strong>60초간</strong> 채팅에 <strong>당근</strong>을 입력하면 돌당근이 생깁니다. 한 번에 최대 1,000개이며 일반 당근보다 5배 단단합니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">❄️</div><div><div class="api-head"><span class="amount">17개</span><h3>얼음</h3><span class="kind attack">방해</span></div><p><strong>30초 동안</strong> 얼어붙습니다. 이동, 시야 조작, 당근 수확을 할 수 없습니다.</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">✨</div><div><div class="api-head"><span class="amount">18개</span><h3>황금당근</h3><span class="kind info">채팅</span></div><p><strong>60초간</strong> 채팅에 <strong>영차</strong>를 입력하면 황금당근이 생깁니다. 최대 300개이며, 캐기 전까지 이자가 붙습니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🚧</div><div><div class="api-head"><span class="amount">19개</span><h3>구멍막기</h3><span class="kind attack">방해</span></div><p><strong>180초 동안</strong> 당근을 판매할 수 없습니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🌿</div><div><div class="api-head"><span class="amount">20개</span><h3>만드라고라</h3><span class="kind attack">방해</span></div><p>만드라고라가 들고 있는 당근의 1~5%를 훔쳐 달아납니다. 잠자리채로 잡을 수 있습니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🌿×10</div><div><div class="api-head"><span class="amount">200개</span><h3>만드라고라 10마리</h3><span class="kind attack">방해</span></div><p>만드라고라 10마리가 한꺼번에 나타납니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🎰</div><div><div class="api-head"><span class="amount">300개</span><h3>도구버려</h3><span class="kind attack">방해</span></div><p>룰렛으로 맨손을 제외한 보유 도구 하나가 파괴됩니다. 파괴된 도구는 상점에서 다시 살 수 있습니다.</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">🎈</div><div><div class="api-head"><span class="amount">310개</span><h3>당근비행선</h3><span class="kind help">도움</span></div><p><strong>30초 동안</strong> 비행선이 지나가며 플레이어 주변에 돈을 뿌립니다.</p></div></article>
+      </div>
+      <article class="paper details">
+        <h3>스트리머가 알아두면 좋은 점</h3>
+        <ul>
+          <li>시간이 있는 효과는 같은 효과가 다시 오면 남은 시간이 더해집니다.</li>
+          <li>돌당근과 황금당근은 시청자 채팅 참여가 필요합니다. 화면 왼쪽 위에서 남은 시간과 채팅 수를 확인할 수 있습니다.</li>
+          <li>어느 규칙에도 맞지 않는 후원은 거대 당근 성장에 누적될 수 있습니다. 거대 당근이 다 자라면 뽑아 보상을 받습니다.</li>
+        </ul>
+      </article>
+      <p class="rule-note">효과와 개수는 서버 보상표를 기준으로 안내합니다. 방송용 보상표가 변경되면 이 페이지도 함께 갱신하세요.</p>
+    </section>
+
+    <section class="section tab-panel" id="help" hidden>
+      <div class="section-head"><span class="num">04</span><h2>문제 해결</h2><small>HELP</small></div>
+      <div class="faq">
+        <details open><summary>후원 효과가 적용되지 않았어요.</summary><p>먼저 게임 창을 앞에 둔 상태에서 플랫폼 연동을 다시 확인하세요. 누락된 후원이라면 <kbd>F7</kbd>을 눌러 직접 지급 메뉴를 열고 해당 후원 항목을 선택합니다. 방향키 또는 W/S로 고른 뒤 Enter를 두 번 누르면 지급됩니다.</p></details>
+        <details><summary>F7 직접 지급은 언제 쓰나요?</summary><p>후원은 확인됐지만 게임 효과가 누락됐을 때만 사용하세요. 직접 지급도 실제 후원과 같은 효과가 적용되며, 지급 기록은 운영자에게 3일 동안 보입니다.</p></details>
+        <details><summary>모드가 게임에서 보이지 않아요.</summary><ul><li>Steam 실행 대신 바탕화면의 <strong>Quadrillion Carrots (모드)</strong> 바로가기로 실행합니다.</li><li>게임 업데이트 직후라면 바로가기로 한 번 실행해 모드 파일을 다시 만듭니다.</li><li>게임 폴더의 <strong>QCModLoader\업데이트.bat</strong>을 실행해 강제로 다시 설치할 수 있습니다.</li></ul></details>
+        <details><summary>설치 또는 로딩 오류는 어디서 확인하나요?</summary><ul><li><strong>게임 폴더\QCModLoader\modloader.log</strong>: 설치·업데이트 기록</li><li><strong>게임 폴더\BepInEx\LogOutput.log</strong>: 모드 로딩 기록</li></ul></details>
+        <details><summary>모드를 완전히 제거하려면 어떻게 하나요?</summary><p>게임 폴더의 <strong>QCModLoader\제거.bat</strong>을 실행하세요. 원본 게임 파일은 건드리지 않습니다. 필요하면 Steam의 게임 파일 무결성 확인으로 원래 상태를 복구할 수 있습니다.</p></details>
+      </div>
+      <article class="paper contact"><h3>방송 시작 전 마지막 확인</h3><p>모드 바로가기로 게임을 실행한 뒤, 게임 창에서 F8 또는 F9로 플랫폼을 연동하세요. 이후 후원 효과가 들어오는지 F7 메뉴의 보상 목록으로도 확인할 수 있습니다.</p></article>
+    </section>
+  </div>
+</main>
+<footer>
+  <strong>🥕 돌당근 서버 위키</strong>
+  <p>Quadrillion Carrots 방송 연동 모드 안내입니다. OWN IT SOLUTIONS, SOOP, 네이버(치지직)의 공식 페이지가 아닙니다.</p>
+  <p><a href="../privacy/">개인정보처리방침</a></p>
+</footer>
+<script>
+  (() => {
+    const ids = ["home", "start", "api", "help"];
+    const wrap = document.querySelector(".wrap");
+    function renderTab() {
+      let id = location.hash.slice(1);
+      if (!ids.includes(id)) id = "home";
+      document.querySelectorAll(".tab-panel").forEach((panel) => { panel.hidden = panel.id !== id; });
+      wrap.hidden = id === "home";
+      document.querySelectorAll("[data-tab]").forEach((link) => {
+        link.toggleAttribute("aria-current", link.dataset.tab === id);
+        if (link.dataset.tab === id) link.setAttribute("aria-current", "page");
+      });
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener("hashchange", renderTab);
+    renderTab();
+  })();
+</script>
+</body>
+</html>
